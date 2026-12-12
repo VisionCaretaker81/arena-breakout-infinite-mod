@@ -1,0 +1,8 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.go linguist-language=Go linguist-detectable=true
+*.java linguist-language=Java linguist-detectable=true
+*.php linguist-language=PHP linguist-detectable=true
+*.py linguist-language=Python linguist-detectable=true
+# d7jw-6165
+# 9hhmxd
