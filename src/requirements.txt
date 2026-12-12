@@ -1,0 +1,4 @@
+# runtime pins for arena-breakout-infinite-mod (dwud-f2de02)
+click>=8,<9
+# d95m-9931
+# jhhnf3
