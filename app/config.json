@@ -1,0 +1,12 @@
+{
+  "autoload": {
+    "psr-4": {
+      "ArenaBreakoutInfiniteMod": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "rev": "9g4x-2ea2"
+}
+# g5fqvv
